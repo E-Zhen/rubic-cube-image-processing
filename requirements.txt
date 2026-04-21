@@ -1,0 +1,7 @@
+opencv-python-headless
+streamlit
+numpy
+kociemba
+scikit-learn
+joblib
+ultralytics
